@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local artifacts
+.playwright-mcp/
+.idea/
+
+# AI-generated showcase candidates (final assets live in public/showcase/)
+/showcase-gen/

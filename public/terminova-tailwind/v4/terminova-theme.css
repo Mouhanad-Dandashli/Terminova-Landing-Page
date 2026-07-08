@@ -1,0 +1,107 @@
+/* ============================================================
+   TERMINOVA — Tailwind v4 theme (v2 · Copper / Obsidian)
+   Usage: this file runs `@import "tailwindcss"`. @import it in your app CSS.
+   FONTS: npm i @fontsource-variable/space-grotesk @fontsource-variable/jetbrains-mono @fontsource-variable/cairo
+          (or uncomment the Google Fonts @import below, or map --font-* to next/font vars)
+   ============================================================ */
+/* @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@100..800&family=Cairo:wght@200..900&display=swap'); */
+
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+/* ============================================================
+   TERMINOVA — Tailwind v4 theme  (v2)
+   Copper / Obsidian · wordmark-first · aperture-o · FLAT (no gradient sheen)
+   ============================================================ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* ---- brand palette ---- */
+  --color-obsidian-950:#080706; --color-obsidian-900:#0c0a09; --color-obsidian-800:#141110;
+  --color-obsidian-700:#1e1916; --color-obsidian-600:#2a231d;
+
+  --color-copper-50:#f7e7db; --color-copper-100:#ecc7ac; --color-copper-200:#e0a985;
+  --color-copper-300:#d98a5a; --color-copper-400:#ce7a45; --color-copper-500:#c46a38; /* brand */
+  --color-copper-600:#a8541f; --color-copper-700:#8a4319; --color-copper-800:#6e3413;
+  --color-copper-900:#532610;
+
+  --color-cream:#f4eee1; --color-sand:#6e655a;
+
+  /* ---- semantic (LIGHT; flipped in .dark) ---- */
+  --color-canvas:#faf7f0; --color-surface:#ffffff; --color-surface-2:#f2eee4;
+  --color-ink:#0c0a09; --color-muted:#6e655a; --color-line:#e7e0d2;
+  --color-accent:#a8541f; --color-accent-fg:#fbf3ea; --color-ring:#c46a38;
+
+  /* ---- type ---- */
+  --font-display:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --font-sans:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,monospace;
+  --font-arabic:"Cairo",ui-sans-serif,system-ui,sans-serif;
+
+  /* ---- radius ---- */
+  --radius-xs:6px; --radius-sm:10px; --radius-md:14px; --radius-lg:20px; --radius-xl:28px;
+
+  /* ---- shadows (no glow; restrained) ---- */
+  --shadow-elevate:0 1px 2px rgb(12 10 9 / .06), 0 8px 24px -12px rgb(12 10 9 / .18);
+  --shadow-copper:0 8px 24px -12px color-mix(in srgb, var(--color-copper-600) 45%, transparent);
+
+  --ease-out-quint:cubic-bezier(.22,1,.36,1);
+}
+
+.dark {
+  --color-canvas:#0c0a09; --color-surface:#141110; --color-surface-2:#1e1916;
+  --color-ink:#f4eee1; --color-muted:#a99b7e; --color-line:#2a231d;
+  --color-accent:#c46a38; --color-accent-fg:#17100a; --color-ring:#c46a38;
+}
+
+@layer base {
+  html{-webkit-text-size-adjust:100%;}
+  body{background-color:var(--color-canvas);color:var(--color-ink);font-family:var(--font-sans);
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+  [dir="rtl"],.font-arabic{font-family:var(--font-arabic);}
+  ::selection{background:color-mix(in srgb,var(--color-copper-500) 28%,transparent);}
+  :focus-visible{outline:2px solid var(--color-ring);outline-offset:2px;}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;}}
+}
+
+@layer components {
+  /* prompt eyebrow: a small copper >_ before a label (matches the logo) */
+  .tm-prompt{display:inline-flex;align-items:center;gap:.5rem;}
+  .tm-prompt::before{content:">_";font-family:var(--font-mono);font-weight:700;
+    color:var(--color-accent);letter-spacing:-.02em;}
+
+  .tm-accent{color:var(--color-accent);}
+  .tm-bg-copper{background:var(--color-accent);}
+  .tm-hairline{height:1px;border:0;background:linear-gradient(90deg,transparent,
+    color-mix(in srgb,var(--color-copper-500) 50%,transparent),transparent);}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--font-display);
+    font-weight:600;font-size:.95rem;line-height:1;padding:.75rem 1.25rem;border-radius:var(--radius-md);
+    border:1px solid transparent;cursor:pointer;
+    transition:transform .18s var(--ease-out-quint),filter .18s,color .18s,border-color .18s,background-color .18s;}
+  .btn-copper{background:var(--color-accent);color:var(--color-accent-fg);box-shadow:var(--shadow-copper);}
+  .btn-copper:hover{filter:brightness(1.07);transform:translateY(-1px);}
+  .btn-outline{background:transparent;color:var(--color-ink);border-color:var(--color-line);}
+  .btn-outline:hover{border-color:var(--color-accent);color:var(--color-accent);}
+  .btn-ghost{background:transparent;color:var(--color-muted);}
+  .btn-ghost:hover{color:var(--color-ink);background:var(--color-surface-2);}
+
+  .card{background:var(--color-surface);border:1px solid var(--color-line);border-radius:var(--radius-lg);
+    box-shadow:var(--shadow-elevate);}
+
+  .badge{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--font-mono);font-size:.72rem;
+    letter-spacing:.08em;text-transform:uppercase;padding:.3rem .6rem;border-radius:var(--radius-xs);
+    border:1px solid var(--color-line);color:var(--color-muted);}
+  .badge-copper{color:var(--color-accent);border-color:color-mix(in srgb,var(--color-accent) 40%,transparent);
+    background:color-mix(in srgb,var(--color-copper-500) 8%,transparent);}
+
+  .input{width:100%;background:var(--color-surface);border:1px solid var(--color-line);border-radius:var(--radius-md);
+    padding:.7rem .9rem;color:var(--color-ink);font-family:var(--font-mono);font-size:.9rem;outline:none;
+    transition:border-color .15s,box-shadow .15s;}
+  .input::placeholder{color:color-mix(in srgb,var(--color-muted) 80%,transparent);}
+  .input:focus{border-color:var(--color-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--color-ring) 22%,transparent);}
+
+  .tm-cursor::after{content:"▊";margin-left:.1em;color:var(--color-accent);animation:tm-blink 1.1s steps(1) infinite;}
+  @keyframes tm-blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+}

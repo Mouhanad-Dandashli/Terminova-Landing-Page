@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "title": "Terminova — From prompt to production",
+    "description": "Terminova is a software studio building AI solutions, web platforms, and mobile apps — taking your idea from prompt to production."
+  },
+  "nav": {
+    "services": "Services",
+    "process": "Process",
+    "work": "Work",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleTheme": "Toggle theme",
+    "switchLocale": "العربية",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "eyebrow": "software studio",
+    "headlineStart": "From",
+    "headlineEnd": "to production.",
+    "cyclingWords": ["prompt", "idea", "blueprint"],
+    "sub": "We turn ambitious ideas into shipped products — AI systems, web platforms, and mobile apps, engineered end to end.",
+    "ctaPrimary": "Start a project",
+    "ctaSecondary": "See our work",
+    "scroll": "scroll"
+  },
+  "marquee": {
+    "label": "Technologies we work with"
+  },
+  "showcase": {
+    "eyebrow": "showcase",
+    "title": "Scroll the build.",
+    "videoLabel": "Terminova build process — from prompt to production",
+    "beats": ["prompt", "build", "production"]
+  },
+  "services": {
+    "eyebrow": "what we build",
+    "title": "What we build.",
+    "items": [
+      {
+        "title": "AI solutions & agents",
+        "description": "Custom AI integrations, autonomous agents, and LLM-powered features — engineered into your product, not bolted on."
+      },
+      {
+        "title": "Web platforms & apps",
+        "description": "Full-stack platforms, SaaS products, and dashboards built for scale, speed, and maintainability."
+      },
+      {
+        "title": "Mobile apps",
+        "description": "iOS and Android apps with native-grade performance from a single, maintainable codebase."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "how we work",
+    "title": "From prompt to production.",
+    "steps": [
+      {
+        "title": "Discover",
+        "description": "We map your goals, users, and constraints into a clear technical brief."
+      },
+      {
+        "title": "Design",
+        "description": "Architecture, interfaces, and prototypes — validated before a line of production code."
+      },
+      {
+        "title": "Build",
+        "description": "Short iterations, continuous demos, and engineering discipline from day one."
+      },
+      {
+        "title": "Ship",
+        "description": "Deployment, monitoring, and support — production is the beginning, not the end."
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "selected work",
+    "title": "Selected work.",
+    "comingSoon": "Concept case study",
+    "items": [
+      {
+        "name": "Ops intelligence platform",
+        "summary": "An AI-assisted operations dashboard that turns raw logistics data into decisions.",
+        "tags": ["AI", "Web"]
+      },
+      {
+        "name": "Commerce companion app",
+        "summary": "A mobile storefront with real-time inventory and a checkout that converts.",
+        "tags": ["Mobile", "Commerce"]
+      },
+      {
+        "name": "Agentic support desk",
+        "summary": "An autonomous support agent that resolves tickets and knows when to hand off.",
+        "tags": ["AI", "Agents"]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "contact",
+    "title": "Let's build.",
+    "sub": "Tell us about your project — we usually reply within a day.",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@company.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "What are you building?",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Message sent. We'll get back to you soon.",
+    "error": "Something went wrong. Please try again.",
+    "validation": {
+      "nameRequired": "Please enter your name.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageMin": "Please tell us a bit more (at least 10 characters)."
+    }
+  },
+  "footer": {
+    "slogan": "From prompt to production",
+    "rights": "© {year} Terminova. All rights reserved."
+  },
+  "whatsapp": {
+    "label": "Chat with us on WhatsApp"
+  },
+  "common": {
+    "loading": "Loading…"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist.",
+    "back": "Back to home"
+  }
+}
