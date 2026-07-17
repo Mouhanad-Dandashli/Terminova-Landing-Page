@@ -26,7 +26,7 @@ export default async function HomePage({ params }: Props) {
         <Showcase />
         <Services />
         <Process />
-        <SelectedWork />
+        {/*<SelectedWork />*/}
         <Contact />
       </main>
       <SiteFooter />
