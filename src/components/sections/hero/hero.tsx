@@ -31,9 +31,9 @@ export function Hero() {
           <Button size="lg" asChild>
             <a href="#contact">{t("ctaPrimary")}</a>
           </Button>
-          <Button size="lg" variant="outline" asChild>
-            <a href="#work">{t("ctaSecondary")}</a>
-          </Button>
+          {/*<Button size="lg" variant="outline" asChild>*/}
+          {/*  <a href="#work">{t("ctaSecondary")}</a>*/}
+          {/*</Button>*/}
         </div>
       </div>
 
